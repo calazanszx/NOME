@@ -1,6 +1,13 @@
 ![Abigail Calazans](https://raw.githubusercontent.com/calazanszx/calazanszx/main/header.svg)
 
-<p align="center">
+<svg width="100%" height="200px" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+        font-size="100" font-family="Pacifico, cursive" fill="none" stroke="#8A2BE2" stroke-width="2">
+    Abigail
+    <animate attributeName="stroke-dasharray" from="0,1000" to="1000,0" dur="3s" fill="freeze" />
+  </text>
+</svg>
+
 Tudo o que faço, faço com dedicação e foco na excelência. Levo a ética profissional a sério, gosto de liderar, ajudar pessoas a atingirem seus objetivos e estou sempre buscando inovação para melhorar a vida das pessoas.
 <br><br>
  · <a href="https://github.com/calazanszx">Meu GitHub</a>
